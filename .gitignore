@@ -5,7 +5,5 @@
 *.tif
 *.asc
 *.zip
-*.csv
 *.geojson
-*.obj
 obj/
