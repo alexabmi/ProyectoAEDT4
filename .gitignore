@@ -1,0 +1,11 @@
+*.exe
+*.o
+.vscode/
+*.osm
+*.tif
+*.asc
+*.zip
+*.csv
+*.geojson
+*.obj
+obj/
